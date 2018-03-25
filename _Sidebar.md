@@ -1,1 +1,1 @@
-Advanced fffffffffffffffffffffffffffff
+[Advanced](https://github.com/kaaax0815/Scratch/wiki/Advanced)
